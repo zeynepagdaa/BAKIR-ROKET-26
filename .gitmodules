@@ -1,0 +1,15 @@
+[submodule "flight-state-apogee-core"]
+	path = flight-state-apogee-core
+	url = https://github.com/zeynepagdaa/flight-state-apogee-core
+[submodule "kalman-filter"]
+	path = kalman-filter
+	url = https://github.com/zeynepagdaa/kalman-filter
+[submodule "telemetry"]
+	path = telemetry
+	url = https://github.com/zeynepagdaa/telemetry
+[submodule "nmea-gps-parser"]
+	path = nmea-gps-parser
+	url = https://github.com/zeynepagdaa/nmea-gps-parser
+[submodule "imu-i2c-bus-recovery"]
+	path = imu-i2c-bus-recovery
+	url = https://github.com/zeynepagdaa/imu-i2c-bus-recovery
