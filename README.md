@@ -1,12 +1,3 @@
 # BAKIR-ROKET-26
-
-ALT MODÜLLERİ BURADAN GÜNCELLEME 
-HER MODÜLÜ KENDİ REPOSUNDAN GÜNCELLE
-
-Alt modülleri güncelledikten sonra:
-1.Masaüstünde shift'e basılı tut + sağ tık
-2.Terminal(Powershell) aç.
-Bunları kopyala:
-3. git submodule update --remote
-4. git commit -am "Alt moduller guncellendi"
- git push origin main
+This repository backs up the flight control computer files developed for the Bakır Rocket Team. The work was carried out for the 2026 TEKNOFEST Rocket Competition (Medium Altitude category). All modules were developed in C using STM32CubeIDE. They cover parts of the sensor calibration, data filtering, custom algorithm, and test code. All submodules are kept private to protect original work and intellectual property.
+For details: please reach out via the contact links on my profile.
